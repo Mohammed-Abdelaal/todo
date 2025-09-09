@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "984569162157",
+    "project_id": "todapp-8267a",
+    "storage_bucket": "todapp-8267a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:984569162157:android:c87b762c80a343c8aa9924",
+        "android_client_info": {
+          "package_name": "com.example.my_new_firebase_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7FSGNq-Lt84KTiihyYkXuzCyvfylP1Qs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:984569162157:android:dde40843113a1753aa9924",
+        "android_client_info": {
+          "package_name": "com.example.todapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD7FSGNq-Lt84KTiihyYkXuzCyvfylP1Qs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
